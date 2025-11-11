@@ -1,0 +1,2 @@
+# kosinduy
+Ristek Mini Hackathon
